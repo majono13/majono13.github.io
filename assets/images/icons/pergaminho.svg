@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <g stroke="#000" stroke-width="20" stroke-linecap="round" stroke-linejoin="round">
+    <!-- folha -->
+    <rect x="122" y="104" width="268" height="304" fill="#f8e7bd" />
+    <rect x="340" y="114" width="40" height="284" fill="#efd59b" stroke="none" />
+    <rect x="122" y="104" width="268" height="304" fill="none" />
+
+    <!-- texto -->
+    <path d="M170 178 H342 M170 224 H342 M170 270 H300 M170 316 H256" fill="none" />
+
+    <!-- selo -->
+    <circle cx="324" cy="330" r="32" fill="#ff6768" />
+
+    <!-- rolos -->
+    <rect x="66" y="52" width="380" height="76" rx="38" fill="#e3b078" />
+    <path d="M110 74 H402" stroke="#f2cd9c" stroke-width="10" />
+    <circle cx="104" cy="90" r="16" fill="#c98a4b" />
+    <rect x="66" y="384" width="380" height="76" rx="38" fill="#e3b078" />
+    <path d="M110 406 H402" stroke="#f2cd9c" stroke-width="10" />
+    <circle cx="408" cy="422" r="16" fill="#c98a4b" />
+  </g>
+</svg>
